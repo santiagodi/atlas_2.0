@@ -1,0 +1,496 @@
+body{
+    margin: 0;
+}
+
+header .fondo{
+    background-image: url(../assets/images/banner-bk.jpg);
+    width: 100%;
+    height: 100%;
+}
+
+.contenido{
+    margin: 180px;
+    margin-top: -810px;
+}
+
+.contenido .part1{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    font-size: 25px;
+}
+
+.contenido img{
+    width: 110px;
+    height: 110px;
+}
+    
+.contenido h1{
+    font-size: 100px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+.contenido p{
+    font-size: 25px;
+    line-height: 40px;
+    color: white;
+}
+
+.contenido button{
+    margin-top: 40px;
+    width: 210px;
+    background-color: #00ffad;
+    padding: 20px;
+    border: none;
+    border-radius: 40px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/*BODY 1*/
+
+.body1 h2{
+    display: flex;
+    justify-content: center;
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 50px;
+}
+
+.imagenes{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 70px;
+    text-align: center;
+}
+
+.imagenes img{
+    width: 200px;
+    height: 200px;
+}
+
+.imagenes .subt{
+    margin: 0;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.imagenes p{
+    font-size: 20px;
+    line-height: 30px;
+}
+
+/*BODY 2*/
+
+.body2{
+    display: flex;
+    background: linear-gradient(-12deg, #00ffad 50%, white 50%);
+}
+
+.contenido2{
+    padding: 200px;
+    padding-left: 180px;
+    margin-top: -100px;
+}
+
+.contenido2 h2{
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.contenido2 p{
+    font-size: 20px;
+    line-height: 35px;
+}
+
+.contenido2 button{
+    margin-top: 50px;
+    width: 210px;
+    background-color: #192440;
+    padding: 20px;
+    border: none;
+    border-radius: 40px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.body2 img{
+    width: 600px;
+    height: 400px;
+    padding-left: 850px;
+    margin-top: -330px
+}
+
+/*BODY 3*/
+
+.body3{
+    display: flex;
+    background-color: #00ffad;
+    margin-top: 0px;
+}
+
+.contenido3{
+    padding: 200px;
+    padding-left: 180px;
+    margin-top: -200px;
+    margin-bottom: -50px;
+}
+
+.contenido3 h2{
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+} 
+
+.contenido3 p{
+    font-size: 20px;
+    line-height: 35px;
+}
+
+.contenido3 button{
+    margin-top: 50px;
+    width: 210px;
+    background-color: #192440;
+    padding: 20px;
+    border: none;
+    border-radius: 40px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.body3 img{
+    width: 600px;
+    height: 400px;
+    margin-top: 40px;
+    margin-left: 200px;
+}
+
+/*BODY4*/
+
+.body4 .titulo{
+    margin-top: 150px;
+    margin-bottom: 60px;
+    display: flex;
+    justify-content: center;
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.cajas{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.cajas .caja{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 410px;
+    background-color: rgb(255, 255, 255);
+    margin: 10px;
+}
+
+.caja h3{
+    margin: 50px;
+    font-size: 30px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.precio{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: -30px;
+}
+
+.precio .num{
+    font-size: 90px;
+    margin-top: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.precio p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    margin: 5px;
+    margin-top: 83px;
+}
+
+.caja .conte{
+   margin: 50px;
+   margin-top: -80px;
+   line-height: 35px;
+   text-align: center;
+}
+
+.caja button{
+    margin: 50px;
+    margin-top: -20px;
+    width: 150px;
+    height: 50px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 23px;
+    border-style: solid;
+    color: rgb(0, 0, 0);
+    font-size: 15px;
+    font-weight: bold;
+}
+
+
+
+.cajas .caja2{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 410px;
+    background-color: #192440;
+    margin: 10px;
+    color: white;
+}
+
+.caja2 h3{
+    margin: 50px;
+    font-size: 30px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.precio{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: -30px;
+}
+
+.precio .num{
+    font-size: 90px;
+    margin-top: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.precio p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    margin: 5px;
+    margin-top: 83px;
+}
+
+.caja2 .conte{
+   margin: 50px;
+   margin-top: -80px;
+   line-height: 35px;
+   text-align: center;
+}
+
+.caja2 button{
+    margin: 50px;
+    margin-top: -20px;
+    width: 150px;
+    height: 50px;
+    background-color: #00ffad;
+    border: none;
+    border-radius: 23px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/*BODY5*/
+
+.body5{
+    height: 900px;
+    width: 100%;
+}
+
+.body5 .up{
+    margin-top: 150px;
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgb(236, 238, 239);
+    padding: 70px;
+}
+
+.down .imgfondo{
+    background-image: url(../assets/images/contact-bk.jpg);
+    width: 100%;
+    height: 100%;
+}
+
+.down .content{
+    margin-top: -500px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.contenido4 p{
+    color: white;
+    line-height: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.contenido4 h2{
+    margin-top: 25px;
+    color: white;
+    font-size: 55px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 20px;
+}
+
+.formulario .cja1{
+    display: flex;
+    color: #00ffad;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.formulario .contenedor1{
+    margin-right: 20px;
+}
+
+.contenedor1 input{
+    border-color: #00ffad;
+    border-style: solid;
+    border-radius: 7px;
+    width: 350px;
+    height: 40px;
+    background: transparent;
+}
+
+.formulario .cja2{
+    margin-top: 30px;
+    color: #00ffad;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.contenedor2 input{
+    border-color: #00ffad;
+    border-style: solid;
+    border-radius: 7px;
+    height: 80px;
+    width: 730px;
+    background: transparent;
+}
+
+.formulario button{
+    margin-top: 20px;
+    width: 740px;
+    height: 50px;
+    background-color: #00ffad;
+    border: none;
+    border-radius: 23px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/*FOOTER*/
+ 
+footer{
+    background-color: #192440;
+    height: 150px;
+}
+
+footer .contef{ 
+    color: white;
+    margin-left: 200px;
+    margin-right: 200px;
+    padding-top: 60px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+/*Media Queries*/
+
+@media (max-width: 1279px) {
+    body {
+    width: 1830px;
+    height: 90%;
+    }
+
+    footer {
+        margin-top: -20px;
+    }
+}
+
+@media (max-width: 768px) {
+    body{
+        width: 1300px;
+        height: 100%;
+    }
+
+    .contenido {
+        margin: 40px;
+        margin-top: -620px;
+        text-align: center;
+    }
+
+    .contenido h1 {
+        font-size: 70px;
+    }
+
+    .contenido p {
+        font-size: 28px;
+    }
+
+    .imagenes {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .body2 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .body2 img {
+        padding: 0;
+        width: 700px;
+        height: 400px;
+        margin-top: 100px;
+        align-items: center;
+    }
+
+    .contenido2 {
+        padding: 40px;
+        margin: 0;
+        text-align: center;
+    }
+
+    .body3 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .body3 img {
+        padding: 0;
+        width: 700px;
+        height: 400px;
+        margin-top: 20px;
+        margin-right: 190px;
+    }
+
+    .contenido3 {
+        padding: 40px;
+        margin: 0;
+        text-align: center;
+    }
+
+    .body4 .cajas{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .body5 .up {
+        flex-wrap: wraps;
+        justify-content: center;
+    }
+
+    .down .content {
+        padding: 70px;
+    }
+
+    footer {
+        margin-top: -215px;
+    }
+}
